@@ -177,12 +177,11 @@ Anticheat.AnnounceJail = 0
 ###################################################################################################
 ```
 
-**Target branch(es)**: 335
+**Target branch(es)**: 335 Azerothcore Master
 
-**Issues addressed**: Update
+**Issues addressed**: Anticheat Module
 
-**Tests performed**: (Does it build, tested in-game, etc)
-Builds and performs
+**Tests performed**: Builds and Performs as intended
 
 # Known issues and TODO list:
 
