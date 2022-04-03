@@ -1,4 +1,4 @@
-**Features**:
+**Features**
 - Passive Anticheat
 - Automatic Moderation options
 - False Positives Reduced Greatly
@@ -7,7 +7,7 @@
 
 ![image](https://user-images.githubusercontent.com/16887899/161452490-84616d55-421b-484b-87f1-948ebb86303d.png)
 
-# Detections Provided:
+# Detections Provided
 - Fly hack
 - Teleport Hack
 - Jump Hack
@@ -19,7 +19,7 @@
 
 ![image](https://user-images.githubusercontent.com/16887899/161452575-6611020f-0853-4a54-8e88-8183088906b8.png)
 
-# Know false positives \ Feature Concerns:
+# Know False Positives \ Feature Concerns
 - Ignore Control:
 Excessive Latency will cause false flags, if the lag is that bad they shouldnt even be playing on the server but it was shown that was the case in CC
 
@@ -37,12 +37,12 @@ On occaussion depending on player's build at times the player may get hit with a
 If offender is a DK in the DK Starter Area they will be shackled on the spot and not teleported. Its the way the core handles keeping the DK in it's zone until successifully completed.
 
 - Following will Jail Break a player out:
-- [x] Summoned by a GM (.sum)
-- [x] Summoned a warlock's box
-- [x] Summoned a masmorra encounter stone
-- [x] BG Queues
-- [x] ARENA Queues
-- [x] DUNGEON Queues
+1. Summoned by a GM (.sum)
+2. Summoned a warlock's box
+3. Summoned a masmorra encounter stone
+4. BG Queues
+5. ARENA Queues
+6. DUNGEON Queues
 
 # Apply SQLs Files
 1. Files are located in the mod-anticheat/sql folder.
@@ -59,7 +59,7 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
                               their reports
 - .anticheat warn       Sends player warning message that they are being monitored
 
-# World Console Logging:
+# World Console Logging
  Currently spams into server.log and world console
 
 ![image](https://user-images.githubusercontent.com/16887899/161452446-b473b177-ef15-4a90-b7d2-2abc73bf6cf3.png)
@@ -187,7 +187,7 @@ Anticheat.AnnounceJail = 0
 
 **Tests performed**: Builds and Performs as intended
 
-# Known issues and TODO list:
+# Known issues and TODO list
 
 - [x] Discuss auto kick\ban feature for automation (Implemented thanks Shauren for the info)
 - [x] Figure out Logging.
