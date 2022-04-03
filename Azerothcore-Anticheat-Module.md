@@ -1,6 +1,6 @@
 _Brought to you by Azerothcore Anticheat Crew_
 
-**Features**
+# **Features**
 - Passive Anticheat
 - Automatic Moderation options
 - False Positives Reduced Greatly
