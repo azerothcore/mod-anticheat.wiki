@@ -1,3 +1,4 @@
+# Azerothcore Anticheat Module
 _Brought to you by Azerothcore Anticheat Crew_
 
 # **Features**
