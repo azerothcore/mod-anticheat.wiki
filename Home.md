@@ -1,0 +1,209 @@
+**Features**:
+- Passive Anticheat
+- Automatic Moderation options
+- False Positives Reduced Greatly
+- Reports to GM's online or Automatically takes actions thru jail\kick\ban. 
+- If you are in .GM on it should not flag you or report you.
+
+![image](https://user-images.githubusercontent.com/16887899/161452490-84616d55-421b-484b-87f1-948ebb86303d.png)
+
+# Detections Provided:
+- Fly hack
+- Teleport Hack
+- Jump Hack
+- Speed Hack
+- Ignore Control (Move while rooted) Hack
+- Water Walk Hack
+- Teleport Z pane Hack
+- Ignore Z Axis Hack
+
+![image](https://user-images.githubusercontent.com/16887899/161452575-6611020f-0853-4a54-8e88-8183088906b8.png)
+
+# Know false positives \ Feature Concerns:
+- Ignore Control:
+Excessive Latency will cause false flags, if the lag is that bad they shouldnt even be playing on the server but it was shown that was the case in CC
+
+- Speed Hack:
+Rogue's Kill Spree spell. Although the aura is added as a exception, if a player encounters a enemy who's health is bigger then what they can kill with that spell, the last hit may register as a speed hack hit due to the last hit lasting 200ms after the aura ends. 
+Flight manger will do a single hit of a speed hack when flying from one flight manager to another.
+It was determined to leave that as a acceptible False Positive.
+
+- Ignore Z-Axis Hack:
+On occaussion depending on player's build at times the player may get hit with a false positive based on if there are "potholes" in the maps\vmaps. Updating maps\vmaps ot latest will help reduce this, ensure compile and maps are at latest.
+
+- Auto Moderation Jail Feature
+If offender is a DK in the DK Starter Area they will be shackled on the spot and not teleported. Its the way the core handles keeping the DK in it's zone until successifully completed.
+
+- Following will Jail Break a player out:
+- [x] Summoned by a GM (.sum)
+- [x] Summoned a warlock's box
+- [x] Summoned a masmorra encounter stone
+- [x] BG Queues
+- [x] ARENA Queues
+- [x] DUNGEON Queues
+
+
+## Apply Appropiate SQL to character and world db.
+
+# GM cmds included:
+
+- .anticheat global     Informs you if anticheat is turned on
+- .anticheat player     Tells you current auto reports
+- .anticheat delete PLAYERNAME     Deletes reports on player from anticheat system    
+- .anticheat jail           Sends Player to gm jail which then shackles them and hearthstone binds them to gm jail.
+- .anticheat parole   Recommended to be used in gm jail, teles to faction capital and rebinds hearthstone there while clearing 
+                              their reports
+- .anticheat warn       Sends player warning message that they are being monitored
+
+# World Console Logging:
+ Currently spams into server.log and world console
+
+![image](https://user-images.githubusercontent.com/16887899/161452446-b473b177-ef15-4a90-b7d2-2abc73bf6cf3.png)
+
+
+**RECOMMEND CONF SETTINGS**
+Confs are reloadable with .reload conf 
+```###################################################################################################
+#    Anti-Cheat System
+#
+#     Anticheat.Enable
+#        Description: Enables or disables the Anticheat System functionality
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+Anticheat.Enable = 1
+
+#     Anticheat.ReportsForIngameWarnings
+#        Description: How many reports the player must have to notify to GameMasters ingame when he generates a new report.
+#        Default:     70
+
+Anticheat.ReportsForIngameWarnings = 70
+
+#     Anticheat.MaxReportsForDailyReport
+#        Description: How many reports must the player have to make a report that it is in DB for a day (not only during the player's session).
+#        Default:     70
+
+Anticheat.MaxReportsForDailyReport = 70
+
+#     Anticheat.ReportinChat
+#       Description: min and max total reports to trigger gm chat message spam.
+#       Default:     So with 70 being min and 80 being max, it will spam gm in chat 10 times.
+#                    Anticheat.ReportinChat.Min = 70
+#                    Anticheat.ReportinChat.Max = 80
+
+Anticheat.ReportinChat.Min = 70
+Anticheat.ReportinChat.Max = 80
+
+#     Anticheat.WriteLog
+#       Description: Enable writing to log when a player is detected using hacks
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+
+Anticheat.WriteLog = 1
+
+#     Anticheat.Detect
+#       Description: It represents which detections are enabled (ClimbHack disabled by default).
+#       Default:    1 - (Enabled)
+#                   0 - (Disabled)
+
+Anticheat.DetectFlyHack = 1
+Anticheat.DetectWaterWalkHack = 1
+Anticheat.DetectJumpHack = 1
+Anticheat.DetectTelePlaneHack = 1
+Anticheat.DetectSpeedHack = 1
+Anticheat.DetectClimbHack = 1
+Anticheat.DetectTelePortHack = 1
+Anticheat.IgnoreControlHack = 1
+Anticheat.DetectZaxisHack =1
+
+#     Anticheat.StricterFlyHackCheck
+#       Description: Checks moveflag ascending (may give false positives)
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+
+Anticheat.StricterFlyHackCheck = 1
+
+###################################################################################################
+#     Automatic Moderation Features
+#
+#     Anticheat.KickPlayer
+#     Anticheat.ReportsForKick
+#
+#       Description: Enables and Auto kick when reports reach threshhold
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#       Default:    70 - (Kick at 70 auto reports)
+#
+
+Anticheat.KickPlayer = 0
+Anticheat.ReportsForKick = 70
+
+#     Anticheat.BanPlayer
+#     Anticheat.ReportsForBan
+#
+#       Description: Enables and Auto ban when reports reach threshhold
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#       Default:    70 - (Kick at 70 auto reports)
+#
+
+Anticheat.BanPlayer = 0
+Anticheat.ReportsForBan = 70
+
+#     Anticheat.JailPlayer
+#     Anticheat.ReportsForJail
+#
+#       Description: Enables and Auto Jail when reports reach threshhold
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#       Default:    70 - (Kick at 70 auto reports)
+#
+
+Anticheat.JailPlayer = 0
+Anticheat.ReportsForJail = 70
+
+#     Anticheat.AnnounceKick
+#     Anticheat.AnnounceBan
+#     Anticheat.AnnounceJail
+#       Description: Send a message to all players when a user kicked, banned, jailed.
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+
+Anticheat.AnnounceKick = 0
+Anticheat.AnnounceBan = 0
+Anticheat.AnnounceJail = 0
+
+# Anticheat Logging\Appenders
+# Currently spams into its own file
+# If you want world console spam just use Logger.anticheat=3,Console Server Anticheat
+
+Appender.Anticheat=2,3,15,anticheat.log,a
+Logger.anticheat=3,Server Anticheat
+
+###################################################################################################
+```
+
+**Target branch(es)**: 335
+
+**Issues addressed**: Update
+
+**Tests performed**: (Does it build, tested in-game, etc)
+Builds and performs
+
+# Known issues and TODO list:
+
+- [x] Discuss auto kick\ban feature for automation (Implemented thanks Shauren for the info)
+- [x] Figure out Logging.
+- [ ] Identify any class\spells that gives false positives, so far only blink and killingspree has been reported
+- [ ] Currently no dedicated collumn for ignore control or teleport hack reporting, but the numbers are added to total report. Custom Messages are adjusted in trinity_string for those two anticheats. The reason being is for some damn reason we are getting unrealistic high numbers being reported in the sql if i add in another collumn or two. I have no idea why that happens.
+
+# Localize Acore_Strings
+- [x] LOCALE_enUS = 0
+- [ ] LOCALE_koKR = 1
+- [ ] LOCALE_frFR = 2
+- [ ] LOCALE_deDE = 3
+- [ ] LOCALE_zhCN = 4
+- [ ] LOCALE_zhTW = 5
+- [x] LOCALE_esES = 6
+- [x] LOCALE_esMX = 7
+- [ ] LOCALE_ruRU = 8
