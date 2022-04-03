@@ -148,7 +148,7 @@ Anticheat.ReportsForKick = 70
 #       Description: Enables and Auto ban when reports reach threshhold
 #       Default:    0 - (Disabled)
 #                   1 - (Enabled)
-#       Default:    70 - (Kick at 70 auto reports)
+#       Default:    70 - (Ban at 70 auto reports)
 #
 
 Anticheat.BanPlayer = 0
@@ -160,7 +160,7 @@ Anticheat.ReportsForBan = 70
 #       Description: Enables and Auto Jail when reports reach threshhold
 #       Default:    0 - (Disabled)
 #                   1 - (Enabled)
-#       Default:    70 - (Kick at 70 auto reports)
+#       Default:    70 - (Jails at 70 auto reports)
 #
 
 Anticheat.JailPlayer = 0
