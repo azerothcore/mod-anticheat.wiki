@@ -64,7 +64,7 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 
 ![image](https://user-images.githubusercontent.com/16887899/161452446-b473b177-ef15-4a90-b7d2-2abc73bf6cf3.png)
 
-
+# Conf
 **RECOMMEND CONF SETTINGS**
 Confs are reloadable with .reload conf 
 ```###################################################################################################
