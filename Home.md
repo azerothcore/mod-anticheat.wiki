@@ -1,5 +1,7 @@
 # Azerothcore Anticheat Module
-_Brought to you by Azerothcore Anticheat Crew_
+<img src="https://user-images.githubusercontent.com/16887899/161453680-dee13221-1f6c-42b6-99f3-e88fa59c52c7.png" width="25" height="25">
+_Brought to you by Azerothcore Anticheat Crew_ 
+<img src="https://user-images.githubusercontent.com/16887899/161453680-dee13221-1f6c-42b6-99f3-e88fa59c52c7.png" width="25" height="25">
 
 # **Features**
 - Passive Anticheat
