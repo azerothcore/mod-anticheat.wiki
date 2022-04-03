@@ -25,6 +25,8 @@ Excessive Latency will cause false flags, if the lag is that bad they shouldnt e
 
 - Speed Hack:
 Rogue's Kill Spree spell. Although the aura is added as a exception, if a player encounters a enemy who's health is bigger then what they can kill with that spell, the last hit may register as a speed hack hit due to the last hit lasting 200ms after the aura ends. 
+
+- Speed Hack:
 Flight manger will do a single hit of a speed hack when flying from one flight manager to another.
 It was determined to leave that as a acceptible False Positive.
 
