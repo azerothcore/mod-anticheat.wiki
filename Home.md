@@ -42,10 +42,12 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 - [x] ARENA Queues
 - [x] DUNGEON Queues
 
+# Apply SQLs Files
+1. Files are located in the mod-anticheat/sql folder.
+2. Apply charactersdb_anticheat.sql to the acore_characters DB.
+3. Apply Acore_strings.sql to the acore_world DB.
 
-## Apply Appropiate SQL to character and world db.
-
-# GM cmds included:
+# GM CMDS
 
 - .anticheat global     Informs you if anticheat is turned on
 - .anticheat player     Tells you current auto reports
