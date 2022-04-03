@@ -1,3 +1,5 @@
+_Brought to you by Azerothcore Anticheat Crew_
+
 **Features**
 - Passive Anticheat
 - Automatic Moderation options
