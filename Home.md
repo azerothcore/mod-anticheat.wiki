@@ -52,6 +52,7 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 - .anticheat global     Informs you if anticheat is turned on
 - .anticheat player     Tells you current auto reports
 - .anticheat delete PLAYERNAME     Deletes reports on player from anticheat system    
+- .anticheat purge      complete clears the player_daily_reports table
 - .anticheat jail           Sends Player to gm jail which then shackles them and hearthstone binds them to gm jail.
 - .anticheat parole   Recommended to be used in gm jail, teles to faction capital and rebinds hearthstone there while clearing 
                               their reports
