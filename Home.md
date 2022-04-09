@@ -189,7 +189,7 @@ Anticheat.AnnounceJail = 0
 
 - [x] Discuss auto kick\ban feature for automation (Implemented thanks Shauren for the info)
 - [x] Figure out Logging.
-- [ ] Identify any class\spells that gives false positives, so far only blink and killingspree has been reported
+- [x] ~~Identify any class\spells that gives false positives, so far only blink and killingspree has been reported~~ At the moment no longer a source concern for the module.
 - [ ] Currently no dedicated collumn for ignore control or teleport hack reporting, but the numbers are added to total report. Custom Messages are adjusted in trinity_string for those two anticheats. The reason being is for some damn reason we are getting unrealistic high numbers being reported in the sql if i add in another collumn or two. I have no idea why that happens.
 
 # Localize Acore_Strings
