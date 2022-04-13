@@ -62,7 +62,7 @@ Being hit with knock back while under the aura effect of daze will trigger a sin
 - .anticheat purge      completely clears the player_daily_reports table
 - .anticheat jail           Sends Player to gm jail which then shackles them and hearthstone binds them to gm jail.
 - .anticheat parole   Recommended to be used in gm jail, teles to faction capital and rebinds hearthstone there while clearing 
-                              their reports
+                              their reports and their deserter auras.
 - .anticheat warn       Sends player warning message that they are being monitored
 
 # World Console Logging
