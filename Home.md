@@ -43,7 +43,7 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 
 # Edge Cases (Exceedingly Rare) False Positives
 
-**[Climb Hack False Positive]** truely unrealistic scenario thru legitmate game play
+**[Climb Hack False Positive]** truely unrealistic scenario
 
 Being hit with knock back while facing a unrealistic swarm of enemies while in cheat god on will give a false hit for Climb Hack due to the chance of knock back being applied by more then one enemy at the same time.
 
