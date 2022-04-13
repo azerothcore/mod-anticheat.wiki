@@ -4,11 +4,13 @@ Brought to you by Azerothcore Anticheat Crew
 <img src="https://user-images.githubusercontent.com/16887899/161453680-dee13221-1f6c-42b6-99f3-e88fa59c52c7.png" width="25" height="25">
 
 # **Features**
-- Passive Anticheat
+- Passive Anticheat implemented and updated
 - Automatic Moderation options
 - False Positives Reduced Greatly
 - Reports to GM's online or Automatically takes actions thru jail\kick\ban. 
+- Actual Detections improved upon drastically 
 - If you are in .GM on it should not flag you or report you.
+- Configuration reloadable via .reload conf gm cmd
 
 ![image](https://user-images.githubusercontent.com/16887899/161452490-84616d55-421b-484b-87f1-948ebb86303d.png)
 
