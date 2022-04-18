@@ -38,8 +38,6 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 
 - Following will Jail Break a player out [[Issue 59]](https://github.com/azerothcore/mod-anticheat/issues/59):
 1. Summoned by a GM (.sum)
-2. Summoned a warlock's box
-3. Summoned a masmorra encounter stone
 
 # Edge Cases (Exceedingly Rare) False Positives
 
