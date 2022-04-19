@@ -54,6 +54,15 @@ Being hit with knock back while under the aura effect of daze will trigger a sin
 2. Apply charactersdb_anticheat.sql to the acore_characters DB.
 3. Apply Acore_strings.sql to the acore_world DB.
 
+# Understanding the Report Tables
+
+Characters DB:
+
+daily_players_reports Table:  is the logged anticheat stats for the players current active sessions.
+
+players_reports_status Table: is the log of the players life time anticheat stats that is logged until purged with .anticheat purge gm cmd.
+![image](https://user-images.githubusercontent.com/16887899/164061094-3acc2989-21aa-4125-b30b-938a79e9db4b.png)
+
 # GM CMDS
 
 - .anticheat global     Informs you if anticheat is turned on
