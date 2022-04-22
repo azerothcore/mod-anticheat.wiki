@@ -45,10 +45,6 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 
 Being hit with knock back while facing a unrealistic swarm of enemies while in cheat god on will give a false hit for Climb Hack due to the chance of knock back being applied by more then one enemy at the same time.
 
-**[Speed Hack False Positive]** was able to replicate once out of 50 scenarios
-
-Being hit with knock back while under the aura effect of daze will trigger a single speed hack.
-
 # Apply SQLs Files
 1. Files are located in the mod-anticheat/sql folder.
 2. Apply charactersdb_anticheat.sql to the acore_characters DB.
