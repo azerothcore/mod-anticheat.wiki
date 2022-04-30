@@ -24,7 +24,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Teleport Z pane Hack
 - Ignore Z Axis Hack
 
-![image](https://user-images.githubusercontent.com/16887899/161452575-6611020f-0853-4a54-8e88-8183088906b8.png)
+![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
 # Know False Positives \ Feature Concerns
 - Ignore Control:
@@ -54,9 +54,9 @@ Being hit with knock back while facing a unrealistic swarm of enemies while in c
 
 Characters DB:
 
-daily_players_reports Table:  is the logged anticheat stats for the players current active sessions.
+players_reports_status Table:  is the logged anticheat stats for the players current active sessions.
 
-players_reports_status Table: is the log of the players life time anticheat stats that is logged until purged with .anticheat purge gm cmd.
+daily_players_reports Table: is the log of the players life time anticheat stats that is logged until purged with .anticheat purge gm cmd.
 ![image](https://user-images.githubusercontent.com/16887899/164061094-3acc2989-21aa-4125-b30b-938a79e9db4b.png)
 
 # GM CMDS
@@ -73,7 +73,8 @@ players_reports_status Table: is the log of the players life time anticheat stat
 # World Console Logging
  Currently spams into server.log and world console
 
-![image](https://user-images.githubusercontent.com/16887899/161452446-b473b177-ef15-4a90-b7d2-2abc73bf6cf3.png)
+![image](https://user-images.githubusercontent.com/16887899/166111228-c25878b6-9615-449f-a8f6-53f3c8f338a2.png)
+
 
 # Conf
 **RECOMMEND CONF SETTINGS**
