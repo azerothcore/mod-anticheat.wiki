@@ -39,12 +39,6 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 - Following will Jail Break a player out [[Issue 59]](https://github.com/azerothcore/mod-anticheat/issues/59):
 1. Summoned by a GM (.sum)
 
-# Edge Cases (Exceedingly Rare) False Positives
-
-**[Climb Hack False Positive]** truely unrealistic scenario
-
-Being hit with knock back while facing a unrealistic swarm of enemies while in cheat god on will give a false hit for Climb Hack due to the chance of knock back being applied by more then one enemy at the same time.
-
 # Apply SQLs Files
 1. Files are located in the mod-anticheat/sql folder.
 2. Apply charactersdb_anticheat.sql to the acore_characters DB.
