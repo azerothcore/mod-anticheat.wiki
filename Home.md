@@ -24,6 +24,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Teleport Z pane Hack
 - Ignore Z Axis Hack
 - Anti-Swim Hack
+- Gravity Hack
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
@@ -134,6 +135,7 @@ Anticheat.DetectTelePortHack = 1
 Anticheat.IgnoreControlHack = 1
 Anticheat.DetectZaxisHack = 1
 Anticheat.AntiSwimHack = 1
+Anticheat.DetectGravityHack = 1
 
 #     Anticheat.StricterFlyHackCheck
 #       Description: Checks moveflag ascending (may give false positives)
