@@ -38,8 +38,7 @@ On occaussion depending on player's build at times the player may get hit with a
 - Auto Moderation Jail Feature
 If offender is a DK in the DK Starter Area they will be shackled on the spot and not teleported. Its the way the core handles keeping the DK in it's zone until successifully completed.
 
-- Following will Jail Break a player out [[Issue 59]](https://github.com/azerothcore/mod-anticheat/issues/59):
-1. Summoned by a GM (.sum)
+- Following will Jail Break a player out [[Issue 59]](https://github.com/azerothcore/mod-anticheat/issues/59):  Summoned by a GM (.sum)
 
 # Apply SQLs Files
 1. Files are located in the mod-anticheat/sql folder.
