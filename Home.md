@@ -65,6 +65,8 @@ daily_players_reports Table: is the log of the players life time anticheat stats
                               their reports and their deserter auras.
 - .anticheat warn       Sends player warning message that they are being monitored
 
+![image](https://user-images.githubusercontent.com/16887899/169362578-5906eb9c-4cd5-477f-a20b-8d8395ff1699.png)
+
 # World Console Logging
  Currently spams into server.log and world console
 
