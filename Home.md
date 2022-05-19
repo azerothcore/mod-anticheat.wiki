@@ -68,6 +68,14 @@ daily_players_reports Table: is the log of the players life time anticheat stats
 # World Console Logging
  Currently spams into server.log and world console
 
+Put in world conf if you want the anticheat to dump into its own file instead of the server.log:
+
+Appender.Anticheat=2,4,15,anticheat.log,a
+Logger.anticheat.module=4, Anticheat
+
+Change up existing Logger.module in world conf:
+Logger.module=4, Console Server
+
 ![image](https://user-images.githubusercontent.com/16887899/166111228-c25878b6-9615-449f-a8f6-53f3c8f338a2.png)
 
 
