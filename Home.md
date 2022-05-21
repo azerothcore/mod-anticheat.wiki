@@ -72,9 +72,9 @@ daily_players_reports Table: is the log of the players life time anticheat stats
 
 Put in world conf if you want the anticheat to dump into its own file instead of the server.log:
 
-**Appender.Anticheat=2,4,15,anticheat.log,a**
+**Appender.Anticheat=2,3,15,anticheat.log,a**
 
-**Logger.anticheat.module=4, Anticheat**
+**Logger.anticheat.module=3, Anticheat**
 
 Change up existing **Logger.module** in worldserver.conf:
 
