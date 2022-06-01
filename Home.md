@@ -40,6 +40,11 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 
 - Following will Jail Break a player out [[Issue 59]](https://github.com/azerothcore/mod-anticheat/issues/59):  Summoned by a GM (.sum)
 
+# Custom Map Notice
+
+Due to the unique handling and creation methods of custom maps with the GroundZ + FloorZ and player Z handling,
+You may experience false detection hits for Teleport to Pane and Ignore Z Axis. This is due to impropper creation of the custom map and not the handling of the anticheat itself.
+
 # Apply SQLs Files
 1. Files are located in the mod-anticheat/sql folder.
 2. Apply charactersdb_anticheat.sql to the acore_characters DB.
