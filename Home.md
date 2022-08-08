@@ -25,6 +25,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Ignore Z Axis Hack
 - Anti-Swim Hack
 - Gravity Hack
+- Anti-Knock Back
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
