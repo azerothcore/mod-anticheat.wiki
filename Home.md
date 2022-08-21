@@ -28,6 +28,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Anti-Knock Back
 - No Fall Damage
 - BG Start Exploit\Hack
+- Op Ack Hack
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
@@ -42,6 +43,10 @@ On occaussion depending on player's build at times the player may get hit with a
 If offender is a DK in the DK Starter Area they will be shackled on the spot and not teleported. Its the way the core handles keeping the DK in it's zone until successifully completed.
 
 - Following will Jail Break a player out [[Issue 59]](https://github.com/azerothcore/mod-anticheat/issues/59):  Summoned by a GM (.sum)
+
+# Common Sense Notice
+
+This anticheat is designed to operate with none modded characters. Modding characters beyond the basic stats of what they are suppose to have possible will cause issues in some cases with false flags. Using select GM CMDS while not in .gm on may cause flags as well. It goes back to the character being modified for that moment outside of stock.
 
 # Custom Map Notice
 
