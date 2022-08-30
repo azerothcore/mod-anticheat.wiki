@@ -50,8 +50,8 @@ This anticheat is designed to operate with none modded characters. Modding chara
 
 # Custom Map Notice
 
-Due to the unique handling and creation methods of custom maps with the GroundZ + FloorZ and player Z handling,
-You may experience false detection hits for Teleport to Pane and Ignore Z Axis. This is due to impropper creation of the custom map and not the handling of the anticheat itself.
+Due to the unique handling and creation methods of custom maps with the GroundZ + FloorZ and player Z handling, lack of propper mmaps and vmaps,
+You may experience false detection hits for Teleport to Pane and Ignore Z Axis and other detections. This is due to impropper creation of the custom map and not the handling of the anticheat itself.
 
 # Apply SQLs Files
 1. Files are located in the mod-anticheat/sql folder.
