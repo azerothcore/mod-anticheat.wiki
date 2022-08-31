@@ -21,6 +21,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Speed Hack
 - Ignore Control (Move while rooted\stunned) Hack
 - Water Walk Hack
+- Climb Hack
 - Teleport Z pane Hack
 - Ignore Z Axis Hack
 - Anti-Swim Hack
