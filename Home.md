@@ -19,7 +19,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Teleport Hack
 - Jump Hack
 - Speed Hack
-- Ignore Control (Move while rooted\stunned) Hack
+- Ignore Control (Move while rooted) Hack
 - Water Walk Hack
 - Climb Hack
 - Teleport Z pane Hack
