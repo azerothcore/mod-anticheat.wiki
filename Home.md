@@ -175,6 +175,13 @@ Anticheat.OpAckOrderHack = 1
 
 Anticheat.StricterFlyHackCheck = 1
 
+#     Anticheat.StricterDetectJumpHack
+#       Description: Checks Stricter moveflag jumping (may give false positives)
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+
+Anticheat.StricterDetectJumpHack = 1
+
 ###################################################################################################
 #     Automatic Moderation Features
 #
