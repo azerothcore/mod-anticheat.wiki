@@ -182,13 +182,13 @@ Anticheat.StricterFlyHackCheck = 1
 
 Anticheat.StricterDetectJumpHack = 1
 
-# Anticheat.SpeedLimitTolerance
-# Description: Speed Limit Tolerance allows a certain whole percentage of tolerance to speed
-# hack logging and detection.
+#     Anticheat.SpeedLimitTolerance
+#       Description: Speed Limit Tolerance allows a certain whole percentage of tolerance to speed
+#       hack logging and detection.
 #
-# Example: AnticheatMgr:: Speed-Hack (Speed Movement at 12% above allowed Server Set rate 8%.)
-# will be detected since its 4 (default) and higher, but anything 3 and lower will not be flagged.
-# Default: 4 - (Default)
+#       Example: AnticheatMgr:: Speed-Hack (Speed Movement at 12% above allowed Server Set rate 8%.)
+#       will be detected since its 4 (default) and higher, but anything 3 and lower will not be flagged.
+#       Default: 4 - (Default)
 #
 
 Anticheat.SpeedLimitTolerance = 4
