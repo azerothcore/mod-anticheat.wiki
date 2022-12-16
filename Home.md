@@ -106,7 +106,9 @@ Change up existing **Logger.module** in worldserver.conf:
 
 # Conf
 **RECOMMEND CONF SETTINGS**
+
 Confs are reloadable with .reload conf 
+
 ```###################################################################################################
 #    Anti-Cheat System
 #
