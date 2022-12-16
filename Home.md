@@ -13,6 +13,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Actual Detections improved upon drastically 
 - If you are in .GM on it should not flag you or report you.
 - Configuration reloadable via .reload conf gm cmd
+- Experimental Countermeasure, currently only time manipulation and limited BG Countermeasure is implemented.
 
 ![image](https://user-images.githubusercontent.com/16887899/161452490-84616d55-421b-484b-87f1-948ebb86303d.png)
 
@@ -32,6 +33,10 @@ Brought to you by Azerothcore Anticheat Crew
 - No Fall Damage
 - BG Start Exploit\Hack
 - Op Ack Hack
+
+# Counter Measures Provided
+- Time Manipulation
+- BG Start Spot Teleport\Exploit
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
@@ -242,6 +247,18 @@ Anticheat.ReportsForJail = 70
 Anticheat.AnnounceKick = 0
 Anticheat.AnnounceBan = 0
 Anticheat.AnnounceJail = 0
+
+#     Anticheat Counter Measures
+#
+#     Anticheat.BG.StartAreaTeleport
+#
+#       Description: Sends player back to start position if player cheats and teleports out of start spot
+#                    before the BG begins.
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.BG.StartAreaTeleport = 1
 
 #
 ###################################################################################################
