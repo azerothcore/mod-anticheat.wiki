@@ -101,8 +101,62 @@ Change up existing **Logger.module** in worldserver.conf:
 
 **Logger.module=4, Console Server**
 
-![image](https://user-images.githubusercontent.com/16887899/166111228-c25878b6-9615-449f-a8f6-53f3c8f338a2.png)
+![image](https://user-images.githubusercontent.com/16887899/166111228-c25878b6-9615-449f-a8f6-53f3c8f338a2.png) 
 
+# Understanding the Anticheat Player Output
+
+The gm cmd .anticheat player will be the most powerful reporting gm command a gm (level 2 or 3) will have available at their gm level.
+typing .anticheat player while the player is targeted or typing .anticheat player PLAYERNAME will Show the following
+
+![image](https://user-images.githubusercontent.com/16887899/208320766-8b43727d-6c8c-4de5-b49e-da6e664c37d3.png)
+
+![image](https://user-images.githubusercontent.com/16887899/208321021-bd1fe0ac-7947-47f6-bf94-24c1c863bb7b.png)
+
+**Information Provided is as follows currently:**
+
+Targeted Player Name: Name of the Player the Output report is for.
+
+IP Address: Ip address of the Player the Output report is for.
+
+Latency: Latency (lag) the Output report is for.
+
+Account Previously Banned: Does the account have a previous ban on record, if yes will show reason and when ban ended.
+
+Character Previously Banned:Does the character have a previous ban on record, if yes will show reason and when ban ended.
+
+Macro Requiring Lua Unlock Detected: If Lua Unlocked only Macros are detected it will output as yes.
+
+Average: Average amount of cheating down with in a minutes time.
+
+Total Reports: Total Amount of ALL Cheats Reported by the anticheat.
+
+Speed Reports:Total Amount of ALL Speed Hacks Reported by the anticheat.
+
+Fly Reports:Total Amount of ALL Fly and Advance Fly Hacks Reported by the anticheat.
+
+Jump Reports:Total Amount of ALL Jump and Advance Jump Hacks Reported by the anticheat.
+
+Walk on Water Reports": Total Amount of ALL Walk on Water Hacks Reported by the anticheat.
+
+Teleport To Plane Reports: Total Amount of ALL Teleport to Plane Reported by the anticheat.
+
+Teleport Reports:Total Amount of ALL Teleport Hacks and Duel Teleport Hacks Reported by the anticheat.
+
+Climb Reports: Total Amount of ALL Climb Hacks Reported by the anticheat.
+
+Ignore Control Reports: Total Amount of ALL Ignore Control Hacks Reported by the anticheat.
+
+Ignore Z-Axis Reports: Total Amount of ALL Ignore Z-Axis Hacks Reported by the anticheat.
+
+Ignore Anti-Swim Reports: Total Amount of ALL Anti-Swim Hacks Reported by the anticheat.
+
+Gravity Reports: Total Amount of ALL Gravity Hacks Reported by the anticheat.
+
+Anti-Knock Back Reports: Total Amount of ALL Anti-Knock Back Hacks Reported by the anticheat.
+
+No Fall Damage Reports:Total Amount of ALL No Fall Damage Hacks Reported by the anticheat.
+
+Op Ack Reports: Total Amount of ALL Op Ack Hacks Reported by the anticheat.
 
 # Conf
 **RECOMMEND CONF SETTINGS**
