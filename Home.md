@@ -13,7 +13,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Actual Detections improved upon drastically 
 - If you are in .GM on it should not flag you or report you.
 - Configuration reloadable via .reload conf gm cmd
-- Experimental Countermeasure, currently only time manipulation and limited BG Countermeasure is implemented.
+- Experimental Countermeasure is implemented.
 
 ![image](https://user-images.githubusercontent.com/16887899/161452490-84616d55-421b-484b-87f1-948ebb86303d.png)
 
@@ -37,6 +37,7 @@ Brought to you by Azerothcore Anticheat Crew
 # Counter Measures Provided
 - Time Manipulation
 - BG Start Spot Teleport\Exploit
+- Teleport Hack
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
@@ -304,7 +305,65 @@ Anticheat.AnnounceKick = 0
 Anticheat.AnnounceBan = 0
 Anticheat.AnnounceJail = 0
 
+#
+###################################################################################################
+
+###################################################################################################
+#   ANTICHEAT COUNTER MEASURE
+#
 #     Anticheat Counter Measures
+#
+#     Anticheat.CM.TIMEMANIPULATION
+#
+#       Description: Counters Time Manipulation hacks. These hacks can cause server to crash.
+#
+#       Default:    1 - (Enabled)
+#                   0 - (Disabled)
+#
+
+Anticheat.CM.TIMEMANIPULATION = 1
+
+#
+#     Anticheat.CM.Teleport
+#
+#       Description: Sends player back to last gps position if player cheats and teleports.
+#
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.Teleport = 1
+
+#
+#     Anticheat.CM.WriteLog
+#
+#       Description: Enables Logging
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.WriteLog = 1
+
+#
+#     Anticheat.CM.ALERTSCREEN
+#
+#       Description: Alerts online GMs of Counter Measure being deployed via screen alert
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.ALERTSCREEN = 1
+
+#
+#     Anticheat.CM.ALERTCHAT
+#
+#       Description: Alerts online GMs of Counter Measure being deployed via chat alert
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.ALERTCHAT= 1
+
 #
 #     Anticheat.BG.StartAreaTeleport
 #
