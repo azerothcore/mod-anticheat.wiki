@@ -38,6 +38,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Time Manipulation
 - BG Start Spot Teleport\Exploit
 - Teleport Hack
+- Fly Hack
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
@@ -335,12 +336,23 @@ Anticheat.CM.TIMEMANIPULATION = 1
 Anticheat.CM.Teleport = 1
 
 #
+#     Anticheat.CM.FLYHACK
+#
+#       Description: Sets player back to the ground if fly hack is detected
+#
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.FLYHACK = 1
+#
 #     Anticheat.CM.WriteLog
 #
 #       Description: Enables Logging
 #       Default:    0 - (Disabled)
 #                   1 - (Enabled)
 #
+
 
 Anticheat.CM.WriteLog = 1
 
