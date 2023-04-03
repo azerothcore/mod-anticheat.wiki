@@ -43,6 +43,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Jump Hack
 - Advance Jump Hack
 - Ignore Z
+- Speed hack
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
@@ -372,6 +373,16 @@ Anticheat.CM.ADVJUMPHACK = 1
 #
 
 Anticheat.CM.IGNOREZ = 1
+
+#
+#     Anticheat.CM.SPEEDHACK
+#
+#       Description: Sets player back to allowed server rate speed when speed hack is detected
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.SPEEDHACK = 1
 
 #
 #     Anticheat.CM.WriteLog
