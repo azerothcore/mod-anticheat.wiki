@@ -21,6 +21,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Fly hack
 - Teleport Hack
 - Jump Hack
+- Advance Jump Hack
 - Speed Hack
 - Ignore Control (Move while rooted) Hack
 - Water Walk Hack
@@ -39,6 +40,9 @@ Brought to you by Azerothcore Anticheat Crew
 - BG Start Spot Teleport\Exploit
 - Teleport Hack
 - Fly Hack
+- Jump Hack
+- Advance Jump Hack
+- Ignore Z
 
 ![image](https://user-images.githubusercontent.com/16887899/166111047-1725718d-0857-46be-8103-9016eb6e6c45.png)
 
@@ -345,6 +349,30 @@ Anticheat.CM.Teleport = 1
 #
 
 Anticheat.CM.FLYHACK = 1
+
+#
+#     Anticheat.CM.JUMPHACK
+#     Anticheat.CM.ADVJUMPHACK
+#       Description: Sets player back to the ground if jump hack is detected
+#
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.JUMPHACK = 1
+Anticheat.CM.ADVJUMPHACK = 1
+
+#
+#     Anticheat.CM.IGNOREZ
+#
+#       Description: Sets player back to the ground if ignore-z hack is detected
+#
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+#
+
+Anticheat.CM.IGNOREZ = 1
+
 #
 #     Anticheat.CM.WriteLog
 #
@@ -352,7 +380,6 @@ Anticheat.CM.FLYHACK = 1
 #       Default:    0 - (Disabled)
 #                   1 - (Enabled)
 #
-
 
 Anticheat.CM.WriteLog = 1
 
