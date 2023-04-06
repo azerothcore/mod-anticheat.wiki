@@ -22,7 +22,7 @@ Brought to you by Azerothcore Anticheat Crew
 - Teleport Hack
 - Jump Hack
 - Advance Jump Hack
-- Speed Hack
+- Speed Hack\Time Manipulation
 - Ignore Control (Move while rooted) Hack
 - Water Walk Hack
 - Climb Hack
